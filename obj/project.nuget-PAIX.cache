@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q/UlL9/bizg=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "filePath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "filePath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "filePath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Unable to load the service index for source https://api.nuget.org/v3/index.json.\r\n  No such host is known. (api.nuget.org:443)\r\n  No such host is known.",
+      "projectPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "filePath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Happmod\\HApp.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
